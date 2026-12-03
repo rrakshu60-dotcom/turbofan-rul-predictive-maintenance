@@ -1,0 +1,241 @@
+{
+  "FD001": {
+    "best_model": "hist_gradient_boosting",
+    "test": {
+      "rmse": 11.781000311218243,
+      "mae": 8.487712049084598,
+      "bias": 1.5503296264024577,
+      "phm_score": 208.75425888394741,
+      "late_share": 0.56,
+      "alert_precision": 1.0,
+      "alert_recall": 0.88,
+      "alert_tp": 22,
+      "alert_fp": 0,
+      "alert_fn": 3,
+      "n": 100
+    },
+    "baseline": {
+      "rmse": 41.94179565195834,
+      "mae": 34.83,
+      "bias": 12.379286025883381,
+      "phm_score": 33354.47175535112,
+      "late_share": 0.5,
+      "alert_precision": NaN,
+      "alert_recall": 0.0,
+      "alert_tp": 0,
+      "alert_fp": 0,
+      "alert_fn": 25,
+      "n": 100
+    },
+    "features": {
+      "n_conditions": 1,
+      "best_silhouette": 0.36351612755384116,
+      "sensors_used": [
+        "s2",
+        "s3",
+        "s4",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "dropped_flat": [
+        "s1",
+        "s5",
+        "s10",
+        "s16",
+        "s18",
+        "s19"
+      ],
+      "dropped_uninformative": []
+    }
+  },
+  "FD002": {
+    "best_model": "hist_gradient_boosting",
+    "test": {
+      "rmse": 13.14610237202784,
+      "mae": 9.478829960064353,
+      "bias": -0.4071179300864775,
+      "phm_score": 788.8346696517979,
+      "late_share": 0.44015444015444016,
+      "alert_precision": 0.9523809523809523,
+      "alert_recall": 0.9836065573770492,
+      "alert_tp": 60,
+      "alert_fp": 3,
+      "alert_fn": 1,
+      "n": 259
+    },
+    "baseline": {
+      "rmse": 44.92892745312801,
+      "mae": 38.14154656047177,
+      "bias": 13.222234351924264,
+      "phm_score": 115589.85268979704,
+      "late_share": 0.5521235521235521,
+      "alert_precision": NaN,
+      "alert_recall": 0.0,
+      "alert_tp": 0,
+      "alert_fp": 0,
+      "alert_fn": 61,
+      "n": 259
+    },
+    "features": {
+      "n_conditions": 6,
+      "best_silhouette": 0.9971493472224043,
+      "sensors_used": [
+        "s2",
+        "s3",
+        "s4",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "dropped_flat": [
+        "s1",
+        "s5",
+        "s18",
+        "s19"
+      ],
+      "dropped_uninformative": [
+        "s10"
+      ]
+    }
+  },
+  "FD003": {
+    "best_model": "hist_gradient_boosting",
+    "test": {
+      "rmse": 11.657534586767069,
+      "mae": 8.01861681514305,
+      "bias": 1.4413916663316144,
+      "phm_score": 254.07761042046153,
+      "late_share": 0.55,
+      "alert_precision": 0.95,
+      "alert_recall": 0.95,
+      "alert_tp": 19,
+      "alert_fp": 1,
+      "alert_fn": 1,
+      "n": 100
+    },
+    "baseline": {
+      "rmse": 43.70001135914202,
+      "mae": 36.442961165048544,
+      "bias": 19.383203883495145,
+      "phm_score": 57686.92164191835,
+      "late_share": 0.65,
+      "alert_precision": NaN,
+      "alert_recall": 0.0,
+      "alert_tp": 0,
+      "alert_fp": 0,
+      "alert_fn": 20,
+      "n": 100
+    },
+    "features": {
+      "n_conditions": 1,
+      "best_silhouette": 0.361773076248678,
+      "sensors_used": [
+        "s2",
+        "s3",
+        "s4",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s17",
+        "s20"
+      ],
+      "dropped_flat": [
+        "s1",
+        "s5",
+        "s16",
+        "s18",
+        "s19"
+      ],
+      "dropped_uninformative": [
+        "s15",
+        "s21"
+      ]
+    }
+  },
+  "FD004": {
+    "best_model": "hist_gradient_boosting",
+    "test": {
+      "rmse": 13.709474842839644,
+      "mae": 9.203298983063933,
+      "bias": 0.6766621316004916,
+      "phm_score": 904.4315352309442,
+      "late_share": 0.5120967741935484,
+      "alert_precision": 0.9791666666666666,
+      "alert_recall": 0.8867924528301887,
+      "alert_tp": 47,
+      "alert_fp": 1,
+      "alert_fn": 6,
+      "n": 248
+    },
+    "baseline": {
+      "rmse": 45.56517147846795,
+      "mae": 38.05917022213398,
+      "bias": 15.126320627222881,
+      "phm_score": 164680.7066035387,
+      "late_share": 0.5443548387096774,
+      "alert_precision": NaN,
+      "alert_recall": 0.0,
+      "alert_tp": 0,
+      "alert_fp": 0,
+      "alert_fn": 53,
+      "n": 248
+    },
+    "features": {
+      "n_conditions": 6,
+      "best_silhouette": 0.9970587240946941,
+      "sensors_used": [
+        "s2",
+        "s3",
+        "s4",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s16",
+        "s17"
+      ],
+      "dropped_flat": [
+        "s1",
+        "s5",
+        "s18",
+        "s19"
+      ],
+      "dropped_uninformative": [
+        "s15",
+        "s20",
+        "s21"
+      ]
+    }
+  }
+}

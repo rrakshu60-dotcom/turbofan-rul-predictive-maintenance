@@ -1,0 +1,10 @@
+check,value
+train units,100
+test units,100
+train rows,20631
+test rows,13096
+non-consecutive cycles (train),0
+non-consecutive cycles (test),0
+missing values,0
+train: every unit ends at RUL 0,0
+test: min true RUL at last cycle,7

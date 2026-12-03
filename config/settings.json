@@ -1,0 +1,146 @@
+{
+  "source": {
+    "kaggle_dataset": "behrad3d/nasa-cmaps",
+    "kaggle_files": [
+      "CMaps/train_FD001.txt",
+      "CMaps/test_FD001.txt",
+      "CMaps/RUL_FD001.txt",
+      "CMaps/train_FD002.txt",
+      "CMaps/test_FD002.txt",
+      "CMaps/RUL_FD002.txt",
+      "CMaps/train_FD003.txt",
+      "CMaps/test_FD003.txt",
+      "CMaps/RUL_FD003.txt",
+      "CMaps/train_FD004.txt",
+      "CMaps/test_FD004.txt",
+      "CMaps/RUL_FD004.txt"
+    ],
+    "raw_dir": "data/raw",
+    "file_patterns": {
+      "train": "train_{subset}.txt",
+      "test": "test_{subset}.txt",
+      "rul": "RUL_{subset}.txt"
+    },
+    "separator": "\\s+",
+    "header": false
+  },
+  "subsets": [
+    "FD001",
+    "FD002",
+    "FD003",
+    "FD004"
+  ],
+  "columns": {
+    "id": "unit",
+    "time": "cycle",
+    "settings": [
+      "setting_1",
+      "setting_2",
+      "setting_3"
+    ],
+    "sensors": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s18",
+      "s19",
+      "s20",
+      "s21"
+    ],
+    "order_when_no_header": [
+      "unit",
+      "cycle",
+      "setting_1",
+      "setting_2",
+      "setting_3",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s18",
+      "s19",
+      "s20",
+      "s21"
+    ]
+  },
+  "labels": {
+    "rul_cap": 125,
+    "rul_cap_note": "piecewise-linear target: degradation is not observable early in life, a common convention for C-MAPSS"
+  },
+  "operating_conditions": {
+    "method": "kmeans",
+    "max_k": 8,
+    "min_silhouette_for_multi": 0.6,
+    "random_seed": 42
+  },
+  "features": {
+    "drop_if_normalised_std_below": 0.02,
+    "drop_if_abs_corr_with_rul_below": 0.05,
+    "rolling_windows": [
+      5,
+      15,
+      30
+    ],
+    "rolling_stats": [
+      "mean",
+      "std",
+      "slope"
+    ],
+    "include_cycle": true
+  },
+  "validation": {
+    "cv_folds": 5,
+    "truncations_per_unit": 5,
+    "random_seed": 42
+  },
+  "models": {
+    "hist_gradient_boosting": {
+      "max_iter": 400,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 40,
+      "l2_regularization": 1.0
+    },
+    "random_forest": {
+      "n_estimators": 150,
+      "min_samples_leaf": 5,
+      "max_features": 0.3,
+      "n_jobs": -1,
+      "max_samples": 0.3
+    },
+    "ridge": {
+      "alpha": 1.0
+    }
+  },
+  "maintenance": {
+    "alert_threshold_cycles": 30,
+    "note": "an alert is raised when predicted RUL <= threshold; we evaluate it against true RUL <= threshold"
+  }
+}
