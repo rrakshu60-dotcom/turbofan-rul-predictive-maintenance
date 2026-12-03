@@ -51,8 +51,5 @@ python notebooks/build_notebook.py          # re-executes notebooks/turbofan_rul
 Other run-to-failure data works too: set `source.file_patterns`, `columns` (or `header: true` for CSVs with headers)
 and `subsets` in the config. A test renames every column and switches to CSV files using config alone.
 
-## Skills demonstrated
-Time-series feature engineering · predictive modelling (scikit-learn) · leakage-free validation · unsupervised
-clustering · model evaluation tied to a business decision · Python · reproducible reporting · aerospace domain data.
 
 Code: MIT. Data: NASA C-MAPSS (public domain, via Kaggle).
