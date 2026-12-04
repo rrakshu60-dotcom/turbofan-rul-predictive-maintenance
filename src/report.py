@@ -1,4 +1,4 @@
-"""Runs every configured subset, writes tables, figures and an auto-generated findings report."""
+"""Runs every configured subset, writes tables, figures and a findings report."""
 from __future__ import annotations
 
 import json
@@ -116,7 +116,7 @@ def sensor_figure(r: dict, cfg) -> str:
 
 def findings_md(results: list[dict], cfg) -> str:
     alert, cap = cfg.s["maintenance"]["alert_threshold_cycles"], cfg.s["labels"]["rul_cap"]
-    L = ["# Turbofan RUL: results (auto-generated)", "",
+    L = ["# Turbofan RUL: results", "",
          f"_Data: Kaggle `{cfg.s['source']['kaggle_dataset']}` (NASA C-MAPSS). Target: remaining useful life (cycles), capped at {cap}. "
          f"Test metrics are computed **once**, on the last observed cycle of every official test engine, against NASA's true RUL file._", "",
          "## Test-set performance", "",

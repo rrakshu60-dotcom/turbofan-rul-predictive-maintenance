@@ -1,4 +1,4 @@
-# Turbofan RUL: results (auto-generated)
+# Turbofan RUL: results
 
 _Data: Kaggle `behrad3d/nasa-cmaps` (NASA C-MAPSS). Target: remaining useful life (cycles), capped at 125. Test metrics are computed **once**, on the last observed cycle of every official test engine, against NASA's true RUL file._
 
